@@ -1,0 +1,18 @@
+{
+  "name": "sudoku-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build && node scripts/version-sw.mjs",
+    "preview": "vite preview --host",
+    "test": "node --test tests/game.test.mjs",
+    "test:browser": "npm run build && node --test tests/browser.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "typescript": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}
